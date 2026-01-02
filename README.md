@@ -11,6 +11,40 @@ A vanilla JavaScript tool for comparing two PDF files side-by-side with visual d
 - **Pixel-Perfect Detection**: Compares PDFs at the pixel level
 - **No Dependencies**: Pure vanilla JavaScript (except PDF.js)
 
+## How to Run
+
+### Option 1: Direct File Opening (Simplest)
+1. Simply double-click `index.html` to open it in your default browser
+2. Start comparing PDFs immediately
+
+### Option 2: Local Web Server (Recommended)
+For better compatibility and to avoid CORS issues, use a local web server:
+
+**Using Python:**
+```bash
+# Python 3
+python -m http.server 8000
+
+# Python 2
+python -m SimpleHTTPServer 8000
+```
+
+**Using Node.js:**
+```bash
+npx http-server -p 8000
+```
+
+**Using PHP:**
+```bash
+php -S localhost:8000
+```
+
+Then open `http://localhost:8000` in your browser.
+
+### Option 3: VS Code Live Server
+1. Install the "Live Server" extension in VS Code
+2. Right-click `index.html` and select "Open with Live Server"
+
 ## Usage
 
 1. Open `index.html` in a modern web browser
