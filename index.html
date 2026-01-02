@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Comparison Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PDF Comparison Tool</h1>
+
+        <div class="controls">
+            <button id="prevPage" disabled>Previous Page</button>
+            <span id="pageInfo">No PDFs loaded</span>
+            <button id="nextPage" disabled>Next Page</button>
+        </div>
+
+        <div class="drop-zones">
+            <div class="drop-zone" id="dropZone1">
+                <div class="drop-content">
+                    <p>Drop PDF 1 Here</p>
+                    <p class="file-name" id="fileName1"></p>
+                </div>
+            </div>
+
+            <div class="drop-zone" id="dropZone2">
+                <div class="drop-content">
+                    <p>Drop PDF 2 Here</p>
+                    <p class="file-name" id="fileName2"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <div class="canvas-wrapper">
+                <h3>PDF 1</h3>
+                <canvas id="canvas1"></canvas>
+            </div>
+
+            <div class="canvas-wrapper">
+                <h3>PDF 2</h3>
+                <canvas id="canvas2"></canvas>
+            </div>
+
+            <div class="canvas-wrapper">
+                <h3>Differences</h3>
+                <canvas id="canvasDiff"></canvas>
+                <p id="diffStatus"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PDF.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
